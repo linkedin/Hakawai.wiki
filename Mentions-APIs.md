@@ -13,7 +13,7 @@
 
 If you choose an 'enclosed' positioning, the plug-in handles sizing and placing the chooser view; no further effort is required.
 
-If you choose a custom positioning, you must call `setChooserTopLevelView:attachmentBlock:` at some point before any mentions are created. The top level view serves as the superview for the chooser view when it is created and attached. The attachment block takes in an argument representing the chooser view, and within it you can resize and reposition the chooser view and set up any layout constraints.
+If you choose a custom positioning, you must call `setChooserTopLevelView:attachmentBlock:`. Call this method *after* you've registered the plug-in to the text view, but *before* any mentions are created (in practice, you will usually call this method during setup). The top level view serves as the superview for the chooser view when it is created and attached. The attachment block takes in an argument representing the chooser view, and within it you can resize and reposition the chooser view and set up any layout constraints.
 
 ### Control Characters ###
 
@@ -29,7 +29,7 @@ This argument can be set to 0 or a negative number if you don't wish to enable i
 
 ### Colors ###
 
-Some factories take in `UIColor` arguments. The `unselectedColor` attribute is a color used to style to mentions text that is 'unselected' (user cursor is not within the mention string). `selectedColor` and `selectedBackgroundColor` are colors used to style mentions text that is selected.
+Some factories take in `UIColor` arguments. The `unselectedColor` attribute is a color used to style mentions text that is 'unselected' (user cursor is not within the mention string). `selectedColor` and `selectedBackgroundColor` are colors used to style mentions text that is selected.
 
 ### Attributes ###
 
