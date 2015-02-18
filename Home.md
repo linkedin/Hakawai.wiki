@@ -2,6 +2,8 @@
 
 Welcome to the Hakawai wiki! **Hakawai** is a drop-in replacement for `UITextView` that supports a number of advanced features. Included with Hakawai is a plug-in for adding support for social media-style **mentions** (or annotations of any sort).
 
+Hakawai includes a sample app that demonstrates some of its features. Read more about the sample app [here](Sample-App).
+
 
 ## Installing ##
 
