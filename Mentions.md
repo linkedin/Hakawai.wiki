@@ -44,7 +44,6 @@ This section describes the `HKWMentionsDelegate` protocol in full detail. Your a
 * `character` is only applicable if `type` is `Explicit`. If so, it contains the control character used to start the mention (for example, `@`). Your app can use this to make decisions on what results to fetch.
 * `completionBlock` is a block your app should call once results are in.
 
-
 #### `completionBlock` ####
 
 The completion block provided to your delegate is your app's way of giving results back to the plug-in. You can call the block synchronously (returning results within the function call) or asynchronously. You can call the block one time or multiple times; the latter is useful if you wish to collect results from multiple sources.
@@ -58,7 +57,6 @@ The block takes three arguments:
 
 Finalizing results causes two things to happen: it removes any loading UI from the chooser view, if applicable, and it causes the plug-in to ignore any further attempts to call the block. Note that calling the block with an empty array will cause the plug-in to finalize the results, regardless of the value of the third argument.
 
-
 ### Displaying UI ###
 
 `cellForMentionsEntity:withMatchString:tableView:` is called on your delegate object when the built-in chooser view needs to display a table view cell for a particular result. It allows you to provide whatever UI you want, as long as your UI takes the form of a `UITableViewCell`.
@@ -69,7 +67,6 @@ This function is called with the following argument:
 * `tableView` is the table view the cell will be displayed within. It is provided so that you can call `dequeueReusableCellWithIdentifier:`.
 
 `heightForCellForMentionsEntity:tableView:` is called on your delegate object when the built-in chooser view needs the height for a table view cell. If you plan on using a single cell to represent all your results, you can simply set this to return a constant value.
-
 
 ### Optional ###
 
@@ -83,3 +80,7 @@ The following methods are optional, and can be implemented as you desire.
 
 `heightForLoadingCellInTableView:` should return the height for the loading cell. Again, this can be set to return a constant for all but the most esoteric use cases.
 
+
+## Mentions APIs ##
+
+See [Mentions APIs](MentionsAPIs) for more details.
