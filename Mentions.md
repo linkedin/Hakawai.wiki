@@ -83,4 +83,4 @@ The following methods are optional, and can be implemented as you desire.
 
 ## Mentions APIs ##
 
-See [Mentions APIs](MentionsAPIs) for more details.
+See [Mentions APIs](Mentions APIs) for more details.
