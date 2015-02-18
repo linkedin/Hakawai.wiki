@@ -21,7 +21,7 @@ You can implement a chooser view in one of two ways: **Type A** and **Type B**.
 
 The `HKWChooserViewProtocol` is described below.
 
-`becomeVisible` should show the chooser view, usually by setting its `hidden` property to `YES`. It should also perform any other work necessary to prepare the chooser view to be shown.
+`becomeVisible` should show the chooser view, usually by setting its `hidden` property to `NO`. It should also perform any other work necessary to prepare the chooser view to be shown.
 
 `resetScrollPositionAndHide` should hide the chooser view. If the chooser view is backed by a scrolling list, this method should also reset the scroll position. It should also perform any other work necessary before hiding the chooser view.
 
