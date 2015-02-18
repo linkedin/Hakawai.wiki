@@ -84,3 +84,8 @@ The following methods are optional, and can be implemented as you desire.
 ## Mentions APIs ##
 
 See [Mentions APIs](Mentions APIs) for more details.
+
+
+## Custom Chooser Views ##
+
+See [Mentions Custom Choosers](Mentions Custom Choosers) for more details.
