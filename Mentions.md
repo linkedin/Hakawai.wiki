@@ -88,4 +88,4 @@ See [Mentions APIs](Mentions APIs) for more details.
 
 ## Custom Chooser Views ##
 
-See [Mentions Custom Choosers](Mentions Custom Choosers) for more details.
+See [Custom Choosers](Custom Choosers) for more information on creating a custom chooser view for use with Mentions.
