@@ -8,7 +8,7 @@
 
 `HKWMentionsChooserPositionMode` is an enum describing the positioning of the chooser view. There are two main categories of options:
 
-* `Enclosed` places the chooser view completely within the bounds of the text view.
+* `Enclosed` places the chooser view completely within the bounds of the text view. (`EnclosedTop` leaves a gap at the top of the text view where user input occurs; `EnclosedBottom` leaves a gap at the bottom.)
 * `Custom` allows your app to specify the exact position, size, and constraints on the chooser view.
 
 If you choose an 'enclosed' positioning, the plug-in handles sizing and placing the chooser view; no further effort is required.
