@@ -89,3 +89,8 @@ See [Mentions APIs](Mentions APIs) for more details.
 ## Custom Chooser Views ##
 
 See [Custom Choosers](Custom Choosers) for more information on creating a custom chooser view for use with Mentions.
+
+
+## State Machine ##
+
+See [Mentions State Machine](Mentions State Machine) for more information on how the Mentions plug-in state machine works.
