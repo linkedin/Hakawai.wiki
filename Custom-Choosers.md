@@ -1,4 +1,4 @@
-**Hakawai** supports custom chooser views, currently for **Mentions** but possibly for other plug-ins in the future.
+**Hakawai** supports custom chooser views, currently for **Mentions** but possibly for other plug-ins in the future. This page describes the specification for custom chooser views.
 
 *IMPORTANT*: The information on this page is correct only for versions `3.*.*` and up. It is not recommended that you attempt to create custom chooser views using older versions.
 
