@@ -16,6 +16,12 @@ You can implement a chooser view in one of two ways: **Type A** and **Type B**.
 
   If you are using chooser views in the context of the Mentions plug-in, you can set the mentions delegate's table view cell related methods to return nil or 0, since they will not be called at all.
 
+### Best Practices ###
+
+Your custom chooser should use Auto Layout. If you are using Auto Layout and your custom chooser is defined programmatically, **make sure** to set `translatesAutoresizingMaskIntoConstraints` to NO for your chooser view and all its subviews.
+
+If possible, avoid defining a fixed height and/or width for your custom chooser through constraints. Your chooser's height and width should be flexible; this is especially important if consumers want to use the `Enclosed` positioning modes, since the chooser view's constrained size will be determined by the size of its enclosing text view. If you are using the `Custom` positioning mode, your chooser view's final size will be determined by its constraints relative to its superview.
+
 
 ## Chooser View Protocol ##
 
