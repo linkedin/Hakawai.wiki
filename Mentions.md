@@ -90,6 +90,8 @@ See [Mentions APIs](Mentions APIs) for more details.
 
 See [Custom Choosers](Custom Choosers) for more information on creating a custom chooser view for use with Mentions.
 
+Note that if you are planning to use Mentions with a Type B custom chooser view, you only need to provide a complete implementation for `asyncRetrieveEntitiesForKeyString:searchType:controlCharacter:completion:`. The two 'required' table view cell-related delegate methods in the `HKWMentionsDelegate` protocol will not be called, and can be implemented through stubs.
+
 
 ## State Machine ##
 
