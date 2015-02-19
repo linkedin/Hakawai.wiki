@@ -88,7 +88,11 @@ See [Mentions APIs](Mentions APIs) for more details.
 
 ## Custom Chooser Views ##
 
-See [Custom Choosers](Custom Choosers) for more information on creating a custom chooser view for use with Mentions.
+In addition to the 'basic' use case, in which the application provides table view cells and results, the Mentions plug-in supports custom choosers. See [Custom Choosers](Custom Choosers) for detailed information on creating a custom chooser view for use with Mentions.
+
+Once you have created a custom chooser view, the following step(s) can be used to register it to the plug-in:
+
+1. After instantiating the plug-in, set its `chooserViewClass` property to the class of your custom chooser.
 
 Note that if you are planning to use Mentions with a Type B custom chooser view, you only need to provide a complete implementation for `asyncRetrieveEntitiesForKeyString:searchType:controlCharacter:completion:`. The two 'required' table view cell-related delegate methods in the `HKWMentionsDelegate` protocol will not be called, and can be implemented through stubs.
 
