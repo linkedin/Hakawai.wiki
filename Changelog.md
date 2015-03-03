@@ -1,5 +1,11 @@
 ## Changelog ##
 
+### 3.2.1 ###
+*Released 03/02/2015*
+
+**Fixes/Architecture**:
+* The single-line viewport mode's `touchCaptureOverlayView` is now configured using Auto Layout.
+
 ### 3.2.0 ###
 *Released 03/02/2015*
 
