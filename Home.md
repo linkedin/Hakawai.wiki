@@ -4,6 +4,8 @@ Welcome to the Hakawai wiki! **Hakawai** is a drop-in replacement for `UITextVie
 
 Hakawai includes a sample app that demonstrates some of its features. Read more about the sample app [here](Sample-App).
 
+For a comprehensive version history and description of changes, please check out the [changelog](Changelog).
+
 
 ## Installing ##
 
