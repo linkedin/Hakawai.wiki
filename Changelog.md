@@ -1,5 +1,16 @@
 ## Changelog ##
 
+### 4.0.2 ###
+*Released 05/11/2015*
+
+**Features**:
+* Added the `mentionsPluginWillActivateChooserView:` method to `HKWMentionsStateChangeDelegate`. This method fires *before* the chooser UI is set up, and gives applications a chance to modify (e.g.) keyboard behavior.
+
+**Fixes/Architecture**:
+* The `mentionsPluginDeactivatedChooserView:` method is now called after all chooser view dismissal work is complete. Because this is theoretically a breaking change, the major version number has been incremented.
+* Changed the way iOS version is detected by the plug-in.
+* Removed several calls to `labs` that were causing warnings.
+
 ### 3.2.1 ###
 *Released 03/02/2015*
 
