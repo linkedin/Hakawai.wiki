@@ -1,5 +1,11 @@
 ## Changelog ##
 
+### 4.1.0 ###
+*Released 05/11/2015*
+
+**Features**:
+* Publicly exposed the `firstResponderIsCycling` property. A host app that expects keyboard notifications may need to use this property to determine whether notifications are spurious or not.
+
 ### 4.0.3 ###
 *Released 05/11/2015*
 
