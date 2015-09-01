@@ -1,5 +1,14 @@
 ## Changelog ##
 
+### 4.2.0 ###
+*Released 09/01/2015*
+
+**Features**:
+* `textViewDidProgrammaticallyUpdate:` delegate method now available. Thanks to @dotjim.
+
+**Miscellaneous**:
+* Sample app now properly builds in Xcode 6.* (Swift 1.2 compliant).
+
 ### 4.1.0 ###
 *Released 05/11/2015*
 
